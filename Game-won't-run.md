@@ -1,0 +1,8 @@
+Windows 10 have some problems running this game, some ideas how to fix that below:
+
+* use [dgVoodoo](http://www.dege.freeweb.hu/) and the game in Glide mode
+    * when you download it, copy `dgVoodoo.conf`, `dgVoodooCpl.exe`, and `3Dfx/x86/Glide3x.dll` (copy only file, not the folder structure)
+    files to SGP folder
+    * You can run `dgVoodooCpl.exe` to configure some options of dgVoodoo, like resolution
+    * Run Stunt GP config and change Rendering from DirectX to Glide
+* disconnect all gamepads and driving wheels
