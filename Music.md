@@ -8,21 +8,21 @@ You can buy music from ["Risen from the Ashes" album here](https://play.google.c
 
 | File name | Song name in-game | Original song name | Album |
 |-|-|-|-|
-| Track2.wav | Japan |  |  |
-| Track3.wav |  | Bjørn Lynne – Palm Freak | Accelerator |
-| Track4.wav |  | Bjørn Lynne – The Hustler | Accelerator |
-| Track5.wav |  | Bjørn Lynne – Alley Kat | Accelerator |
-| Track6.wav |  | Bjørn Lynne – Turbo Grid | Accelerator |
-| Track7.wav |  | Marc Pattison – Space Jam ? | Risen from the Ashes |
-| Track8.wav |  | Bjørn Lynne – Space Precinct | Talisman |
-| Track9.wav | France |  |  |
-| Track10.wav |  | Bjørn Lynne – Road Hog | Accelerator |
-| Track11.wav |  |  |  |
-| Track12.wav |  | Bjørn Lynne – Monkey See Monkey Do | Accelerator |
-| Track13.wav |  |  |  |
-| Track14.wav |  |  |  |
-| Track15.wav |  |  |  |
-| Track20.wav |  |  |  |
-| Track21.wav |  |  |  |
-| Track22.wav |  |  |  |
-| Track23.wav |  |  |  |
+| Track2.wav | Japan / Bank Job |  |  |
+| Track3.wav | Roughdust Flats | Bjørn Lynne – Palm Freak | Accelerator |
+| Track4.wav | Wide Wall Chase | Bjørn Lynne – The Hustler | Accelerator |
+| Track5.wav | Skytop Speed Circuit | Bjørn Lynne – Alley Kat | Accelerator |
+| Track6.wav | Snakestorm | Bjørn Lynne – Turbo Grid | Accelerator |
+| Track7.wav | The Loopback | Marc Pattison – Space Jam ? | Risen from the Ashes |
+| Track8.wav | Flying Finish | Bjørn Lynne – Space Precinct | Talisman |
+| Track9.wav | France / The Chronozone |  |  |
+| Track10.wav | Enter Your Name | Bjørn Lynne – Road Hog | Accelerator |
+| Track11.wav | Select Track |  |  |
+| Track12.wav | Main Menu | Bjørn Lynne – Monkey See Monkey Do | Accelerator |
+| Track13.wav | Arcade Results |  |  |
+| Track14.wav | Records |  |  |
+| Track15.wav | Select Vehicle |  |  |
+| Track20.wav | Game Over |  |  |
+| Track21.wav | 1st, 2nd, 3rd Place |  |  |
+| Track22.wav | 4th, 5th, 6th Place |  |  |
+| Track23.wav | Race Results |  |  |
