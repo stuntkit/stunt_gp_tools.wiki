@@ -8,5 +8,5 @@ Windows 10 have some problems running this game, some ideas how to fix that belo
 * disconnect all gamepads and driving wheels
 * Enable DirectPlay (and hopefully DirectDraw)
     * `Win+R`, type in `appwiz.cpl` to enter `Programs and Features`
-    * There should be `DirectPlay` under something like '"older version features"
+    * There should be `DirectPlay` under something like "older version features"
 * `Win+R`, type in `dxdiag` and check on screen tab if DirectDraw acceleration is on
