@@ -9,4 +9,4 @@ Windows 10 have some problems running this game, some ideas how to fix that belo
 * Enable DirectPlay (and hopefully DirectDraw)
     * `Win+R`, type in `appwiz.cpl` to enter `Programs and Features`
     * There should be `DirectPlay` under something like '"older version features"
-* `Win+R`, type in `dxdiag` and check on screen  tab if DirectDraw acceleration is on
+* `Win+R`, type in `dxdiag` and check on screen tab if DirectDraw acceleration is on
