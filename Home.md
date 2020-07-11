@@ -3,3 +3,8 @@ Welcome to the Stunt GP formats wiki!
 * [[The game won't boot on Windows 10 :(|Game won't run]]
 * [[Game engine limitations|Limitations]]
 * [[Music used in the game|Music]]
+* File formats
+    * [[.wad (Worms .dir)|.dir format]]
+    * [[.pc|.PC format]]
+    * [[.PMD|.PMD format]]
+    * [[.rpl|.rpl format]]
