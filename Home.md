@@ -8,3 +8,4 @@ Welcome to the Stunt GP formats wiki!
     * [[.pc|.PC format]]
     * [[.PMD|.PMD format]]
     * [[.rpl|.rpl format]]
+    * [[config.cfg|Binary config file]]
