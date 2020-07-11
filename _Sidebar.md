@@ -1,6 +1,6 @@
-* [[The game won't boot on Windows 10 :(|Game won't run]]
+* [[The game won't run on Windows 10|Game won't run]]
 * [[Game engine limitations|Limitations]]
-* [[Music used in the game|Music]]
+* [[Music|Music]]
 * File formats
     * [[.wad|.dir format]]
     * [[.pc|.PC format]]
