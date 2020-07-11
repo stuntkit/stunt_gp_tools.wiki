@@ -1,0 +1,10 @@
+* [[The game won't boot on Windows 10 :(|Game won't run]]
+* [[Game engine limitations|Limitations]]
+* [[Music used in the game|Music]]
+* File formats
+    * [[.wad|.dir format]]
+    * [[.pc|.PC format]]
+    * [[.PMD|.PMD format]]
+    * [[.rpl|.rpl format]]
+    * [[config.cfg|Binary config file]]
+    * [[setup.bin|Save file]]
