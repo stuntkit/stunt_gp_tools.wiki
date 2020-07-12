@@ -10,3 +10,4 @@ Welcome to the Stunt GP formats wiki!
     * [[.rpl|.rpl format]]
     * [[config.cfg|Binary config file]]
     * [[setup.bin save file|Save file]]
+    * [[ghostXX.bin|Ghost file]]
