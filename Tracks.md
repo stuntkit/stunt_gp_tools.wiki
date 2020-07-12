@@ -1,3 +1,4 @@
+Flag, country, number and type read from catalog pages, I don't know what Flag colour and number means
 | ID | Name | Flag | Country | Number | Type | Notes |
 |-|-|-|-|-|-|-|
 | default | Arena? |  |  |  |  | There is default.cfg, but it's not showed anywhere in a game, might store arena for Stunt mode |
