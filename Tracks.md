@@ -1,7 +1,7 @@
 Flag, country, number and type read from catalog pages, I don't know what Flag colour and number means
 | ID | Name | Flag | Country | Number | Type | Notes |
 |-|-|-|-|-|-|-|
-| default | Arena? |  |  |  |  | There is default.cfg, but it's not showed anywhere in a game, might store arena for Stunt mode |
+| default | Arena? |  |  |  |  | it's not showed anywhere in a game, might store arena for Stunt mode |
 | 1 | Crazy Straights | Red | France | 6 | Stunts? |  |
 | 2 | Bank Job? | Red | Japan | 4 | Handling? | Odskok in Polish, why? |
 | 3 | Tubular hell | Blue | Japan | 7 | Stunts |  |
