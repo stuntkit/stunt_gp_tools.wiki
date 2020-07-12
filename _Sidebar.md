@@ -1,6 +1,8 @@
 * [[The game won't run on Windows 10|Game won't run]]
 * [[Game engine limitations|Limitations]]
 * [[Music|Music]]
+* [[Tracks|Tracks]]
+* [[Cars|Cars]]
 * File formats
     * [[.wad|.dir format]]
     * [[.pc|.PC format]]
