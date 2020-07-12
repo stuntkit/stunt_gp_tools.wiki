@@ -3,7 +3,7 @@ Flag, country, number and type read from catalog pages, I don't know what Flag c
 |-|-|-|-|-|-|-|
 | default | Arena? |  |  |  |  | it's not showed anywhere in a game, might store arena for Stunt mode |
 | 1 | Crazy Straights | Red | France | 6 | Stunts? |  |
-| 2 | Bank Job? | Red | Japan | 4 | Handling? | Odskok in Polish, why? |
+| 2 | Bank Job? | Red | Japan | 4 | Handling? | |
 | 3 | Tubular hell | Blue | Japan | 7 | Stunts |  |
 | 4 | Curbed Heights | Red | France | 6 | Handling? |  |
 | 5 | Flying Finish | Blue | Italy | 8 | Stunts |  |
