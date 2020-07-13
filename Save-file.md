@@ -2,6 +2,8 @@ There is one unfinished Okteta structure with some recognized values
 
 Save file stores top scores, unlocked tracks/cars etc., sound volume (is setup.bin exists volumes from `game.cfg` is not used), current language, camera settings, but it doesn't seem to store graphics quality
 
+Time - time/60 = seconds.miliseconds; 2181/60 = 36.35
+
 Names written in **bold** are described in detail below the main table
 
 |Offset|Size|Description|
@@ -57,9 +59,9 @@ Names written in **bold** are described in detail below the main table
 
 |Offset|Size|Description|
 |-|-|-|
-|0x314|0x4|maybe lap time, similar to time_t?, def `20 1C 00 00`|
+|0x314|0x4|lap time, def `20 1C 00 00`|
 |0x318|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
-|0x31C|0x4|maybe total time, def `A08C0000`|
+|0x31C|0x4|total time, def `A08C0000`|
 |0x320|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
 |0x324|0x4|???, def 0 |
 |0x328|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
