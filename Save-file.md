@@ -6,7 +6,7 @@ Names written in **bold** are described in detail below the main table
 
 |Offset|Size|Description|
 |-|-|-|
-|0x0|0x4|???|
+|0x0|0x4|Might be magic `\x1C\x21\x00\x00`|
 |0x4|0x4|some kind of checksum|
 |-|-|-|
 |0x70|0x4|Camera 0-4 (close/medium/chasing/auto)|
