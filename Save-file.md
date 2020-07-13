@@ -16,19 +16,37 @@ Names written in **bold** are described in detail below the main table
 |-|-|-|
 |0x314|???|**Arcade mode**, might begin earlier, need to investigate further|
 |0x374|0x320|Arcade mode **records**, array with 100 elements|
-|0x694|???|right after|
-|-|-|-|
-|0x740|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
-|-|-|-|
-|0x740|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
-|0x740|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
-|0x740|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
-|-|-|-|
-|0xADC|-|Time trial **records** for Curb City Circuit (id 13), array with 10 elements|
-|-|-|-|
-|0xF20|0xB00|**Championship**, array with 8 elements|
-|0x1A20|???|???, address right after that table|
-|-|-|-|
+|0x694|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
+|0x6e8|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
+|0x73C|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
+|0x790|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0x7E4|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0x838|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0x88C|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0x8E0|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0x934|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0x98C|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0x9DC|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0xA30|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0xA84|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
+|0xAD8|0x54|Time trial **records** for Curb City Circuit (id 13), array with 10 elements|
+|0xB2C|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xB80|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xBD4|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xC28|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xC7C|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xCD0|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xD24|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xD78|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xDCC|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xE20|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xE74|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
+|0xEC8|0x54|???|
+|0xF1C|0xB00|**Championship**, array with 8 elements|
+|0x1A1C|0x320|looks like array of sorts|
+|0x1D3C|0x20|???|
+|0x1D5C|0x50|Championship money or score **records**, array with 10 elements|
+|0x1DAC|0x50|Championship money or score **records**, array with 10 elements|
 |0x1DFC|0x320|Stunts mode **records**, sorted array with 100 elements|
 
 
@@ -51,6 +69,7 @@ After first record there is empty one and after that second record. All of them 
 
 |Offset|Size|Description|
 |-|-|-|
+|0xF1C|0x4|???|
 |0xF20|0x4|Player name, 3chars + \0|
 |-|-|-|
 |0xF28|0x4|Money|
@@ -64,6 +83,7 @@ After first record there is empty one and after that second record. All of them 
 |0x4|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
 
 #### Records for time trials
+At the beginning of each table there is `00 00 00 00` spacer
 
 |Offset|Size|Description|
 |-|-|-|
