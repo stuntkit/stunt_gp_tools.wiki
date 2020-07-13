@@ -46,7 +46,7 @@ Names written in **bold** are described in detail below the main table
 |0xDCC|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
 |0xE20|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
 |0xE74|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xEC8|0x54|???, probably should be empt|
+|0xEC8|0x54|???, probably should be empty, looks like space prepared for unfinished track|
 |0xF1C|0xB00|**Championship**, array with 8 elements|
 |0x1A1C|0x320|looks like array of sorts|
 |0x1D3C|0x20|???, probably should be empty|
