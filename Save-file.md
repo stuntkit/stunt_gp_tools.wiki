@@ -14,13 +14,32 @@ Names written in **bold** are described in detail below the main table
 |-|-|-|
 |0x90|0x4|Language id, in Polish version it's set to 1|
 |-|-|-|
+|0x314|???|**Arcade mode**, might begin earlier, need to investigate further|
+|0x374|0x320|Arcade mode **records**, array with 100 elements|
+|0x694|???|right after|
+|-|-|-|
 |0xF20|0xB00|**Championship**, array with 8 elements|
 |0x1A20|???|???, address right after that table|
 |-|-|-|
-|0x1DFC|0x320|**Stunts mode**, sorted array with 100 elements|
+|0x1DFC|0x320|Stunts mode **records**, sorted array with 100 elements|
 
 
-Championship (offsets for 1st slot, each slot is 0x160 bytes long):
+#### Arcade mode (offsets for 1st element, each element is 0x8 bytes long):
+
+|Offset|Size|Description|
+|-|-|-|
+|0x314|0x4|maybe lap time, similar to time_t?, def `20 1C 00 00`|
+|0x318|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x31C|0x4|maybe total time, def `A08C0000`|
+|0x320|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x324|0x4|???, def 0 |
+|0x328|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x32C|0x4|Stunts score, def 0|
+|0x330|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+
+After first record there is empty one and after that second record. All of them are very close to records array, how it it inserted then?
+
+#### Championship (offsets for 1st slot, each slot is 0x160 bytes long):
 
 |Offset|Size|Description|
 |-|-|-|
@@ -29,9 +48,9 @@ Championship (offsets for 1st slot, each slot is 0x160 bytes long):
 |0xF28|0x4|Money|
 |-|-|-|
 
-Stunts mode (offsets for 1st element, each element is 0x8 bytes long):
+#### Records:
 
 |Offset|Size|Description|
 |-|-|-|
-|0x1DFC|0x4|Score, set to 0 for empty scores|
-|0x1E00|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x0|0x4|Score, set to 0 for empty scores|
+|0x4|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
