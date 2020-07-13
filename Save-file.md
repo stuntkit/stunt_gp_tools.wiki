@@ -18,6 +18,14 @@ Names written in **bold** are described in detail below the main table
 |0x374|0x320|Arcade mode **records**, array with 100 elements|
 |0x694|???|right after|
 |-|-|-|
+|0x740|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
+|-|-|-|
+|0x740|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
+|0x740|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
+|0x740|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
+|-|-|-|
+|0xADC|-|Time trial **records** for Curb City Circuit (id 13), array with 10 elements|
+|-|-|-|
 |0xF20|0xB00|**Championship**, array with 8 elements|
 |0x1A20|???|???, address right after that table|
 |-|-|-|
@@ -54,3 +62,11 @@ After first record there is empty one and after that second record. All of them 
 |-|-|-|
 |0x0|0x4|Score, set to 0 for empty scores|
 |0x4|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+
+#### Records for time trials
+
+|Offset|Size|Description|
+|-|-|-|
+|0x0|0x4|Time, something similar to time_t|
+|0x4|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+
