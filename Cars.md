@@ -22,7 +22,7 @@ Polish names were added temporarily, it helps me with digging in my version
 | 18 | Worms Mobile | Autoworm | Team Specials |  |
 | 19 | Formula 17 | Formuła 17 | Team Specials |  |
 | 20 | Team Machine | Team | Team Specials |  |
-| 21 | ? | Kaskader |  | Used only in stunts mode, modified version of Dune Rat? |
+| 21 | ? | Kaskader |  | Used only in stunts mode, modified version of Sky Hawk? |
 
 | Group | Type |
 |-|-|
