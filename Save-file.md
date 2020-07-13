@@ -33,5 +33,5 @@ Stunts mode (offsets for 1st element, each element is 0x8 bytes long):
 
 |Offset|Size|Description|
 |-|-|-|
-|0x1DFC|0x4|Score|
-|0x1E00|0x4|Player name, 3chars + \0|
+|0x1DFC|0x4|Score, set to 0 for empty scores|
+|0x1E00|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
