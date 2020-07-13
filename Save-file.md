@@ -17,8 +17,8 @@ Names written in **bold** are described in detail below the main table
 |-|-|-|
 |0x114|0x260|**Arcade mode**, 19 records, first one is unused (18 tracks in arcade)|
 |0x374|0x320|Arcade mode **records**, array with 100 elements|
-|0x694|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
-|0x6e8|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
+|0x694|0x50|Time trial **records** for ??? (id ?), array with 10 elements|
+|0x6e8|0x50|Time trial **records** for ??? (id ?), array with 10 elements|
 |0x73C|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
 |0x790|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
 |0x7E4|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
