@@ -6,7 +6,8 @@ Names written in **bold** are described in detail below the main table
 
 |Offset|Size|Description|
 |-|-|-|
-|0x4|0x1|Looks like camera setting, but it's hard to tell how it works, possibly dependent on language setting?|
+|-|-|-|
+|0x70|0x4|Camera 0-4 (close/medium/chasing/auto)|
 |-|-|-|
 |0x7C|0x4|Music volume|
 |0x80|0x4|SFX volume|
@@ -14,7 +15,7 @@ Names written in **bold** are described in detail below the main table
 |-|-|-|
 |0x90|0x4|Language id, in Polish version it's set to 1|
 |-|-|-|
-|0x314|???|**Arcade mode**, might begin earlier, need to investigate further|
+|0x114|0x260|**Arcade mode**, 19 records, first one is unused (18 tracks in arcade)|
 |0x374|0x320|Arcade mode **records**, array with 100 elements|
 |0x694|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
 |0x6e8|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
@@ -41,10 +42,10 @@ Names written in **bold** are described in detail below the main table
 |0xDCC|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
 |0xE20|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
 |0xE74|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xEC8|0x54|???|
+|0xEC8|0x54|???, probably should be empt|
 |0xF1C|0xB00|**Championship**, array with 8 elements|
 |0x1A1C|0x320|looks like array of sorts|
-|0x1D3C|0x20|???|
+|0x1D3C|0x20|???, probably should be empty|
 |0x1D5C|0x50|Championship money or score **records**, array with 10 elements|
 |0x1DAC|0x50|Championship money or score **records**, array with 10 elements|
 |0x1DFC|0x320|Stunts mode **records**, sorted array with 100 elements|
