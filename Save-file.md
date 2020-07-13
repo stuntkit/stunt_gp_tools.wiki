@@ -17,7 +17,7 @@ Names written in **bold** are described in detail below the main table
 |0xF20|8 * 0x160|**Championship**, array with 8 elements|
 |0x1A20|???|???, address right after that table|
 |-|-|-|
-|0x1DFC|0x320|**Stunts mode**, array with 100 elements|
+|0x1DFC|0x320|**Stunts mode**, sorted array with 100 elements|
 
 
 Championship (offsets for 1st slot, each slot is 0x160 bytes long):
@@ -29,7 +29,7 @@ Championship (offsets for 1st slot, each slot is 0x160 bytes long):
 |0xF28|0x4|Money|
 |-|-|-|
 
-Stunts mode (offsets for 1st slot, each slot is 0x8 bytes long):
+Stunts mode (offsets for 1st element, each element is 0x8 bytes long):
 
 |Offset|Size|Description|
 |-|-|-|
