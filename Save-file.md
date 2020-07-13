@@ -2,6 +2,8 @@ There is one unfinished Okteta structure with some recognized values
 
 Save file stores top scores, unlocked tracks/cars etc., sound volume (is setup.bin exists volumes from `game.cfg` is not used), current language, camera settings, but it doesn't seem to store graphics quality
 
+Names written in **bold** are described in detail below the main table
+
 |Offset|Size|Description|
 |-|-|-|
 |0x4|0x1|Looks like camera setting, but it's hard to tell how it works, possibly dependent on language setting?|
@@ -12,9 +14,10 @@ Save file stores top scores, unlocked tracks/cars etc., sound volume (is setup.b
 |-|-|-|
 |0x90|0x4|Language id, in Polish version it's set to 1|
 |-|-|-|
-|0xF20|8 * 0x160|Championship, table of 8 slots|
-|0x1A20|???|???, right after that table|
+|0xF20|8 * 0x160|**Championship**, array with 8 elements|
+|0x1A20|???|???, address right after that table|
 |-|-|-|
+|0x1DFC|0x320|**Stunts mode**, array with 100 elements|
 
 
 Championship (offsets for 1st slot, each slot is 0x160 bytes long):
@@ -25,3 +28,10 @@ Championship (offsets for 1st slot, each slot is 0x160 bytes long):
 |-|-|-|
 |0xF28|0x4|Money|
 |-|-|-|
+
+Stunts mode (offsets for 1st slot, each slot is 0x8 bytes long):
+
+|Offset|Size|Description|
+|-|-|-|
+|0x1DFC|0x4|Score|
+|0x1E00|0x4|Player name, 3chars + \0|
