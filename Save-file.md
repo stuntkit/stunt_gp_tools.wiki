@@ -14,7 +14,7 @@ Names written in **bold** are described in detail below the main table
 |-|-|-|
 |0x90|0x4|Language id, in Polish version it's set to 1|
 |-|-|-|
-|0xF20|8 * 0x160|**Championship**, array with 8 elements|
+|0xF20|0xB00|**Championship**, array with 8 elements|
 |0x1A20|???|???, address right after that table|
 |-|-|-|
 |0x1DFC|0x320|**Stunts mode**, sorted array with 100 elements|
