@@ -62,13 +62,13 @@ Read whole file, set bytes 0x4-0x7 to 0 (whole checksum), then loop over all byt
 |Offset|Size|Description|
 |-|-|-|
 |0x314|0x4|lap time, def `20 1C 00 00`|
-|0x318|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x318|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 |0x31C|0x4|total time, def `A08C0000`|
-|0x320|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x320|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 |0x324|0x4|???, def 0 |
-|0x328|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x328|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 |0x32C|0x4|Stunts score, def 0|
-|0x330|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x330|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 
 After first record there is empty one and after that second record. All of them are very close to records array, how it it inserted then?
 
@@ -87,7 +87,7 @@ After first record there is empty one and after that second record. All of them 
 |Offset|Size|Description|
 |-|-|-|
 |0x0|0x4|Score, set to 0 for empty scores|
-|0x4|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x4|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 
 #### Records for time trials
 At the beginning of each table there is `00 00 00 00` spacer
@@ -95,5 +95,5 @@ At the beginning of each table there is `00 00 00 00` spacer
 |Offset|Size|Description|
 |-|-|-|
 |0x0|0x4|Time, something similar to time_t|
-|0x4|0x4|Player name, 3chars + \0, set to `\x2E\x2E\x2E\x00` for empty scores|
+|0x4|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 
