@@ -9,7 +9,7 @@ Names written in **bold** are described in detail below the main table
 |Offset|Size|Description|
 |-|-|-|
 |0x0|0x4|Might be magic `\x1C\x21\x00\x00`|
-|0x4|0x4|some kind of checksum|
+|0x4|0x4|**checksum**|
 |-|-|-|
 |0x70|0x4|Camera 0-4 (close/medium/chasing/auto)|
 |-|-|-|
@@ -54,6 +54,8 @@ Names written in **bold** are described in detail below the main table
 |0x1DAC|0x50|Championship money or score **records**, array with 10 elements|
 |0x1DFC|0x320|Stunts mode **records**, sorted array with 100 elements|
 
+#### Checksum
+Read whole file, set bytes 0x4-0x7 to 0 (whole checksum), then loop over all bytes `hash = int(data[i]) + ( hash >> 0x1D | ((hash << 3) % 2^32))`
 
 #### Arcade mode (offsets for 1st element, each element is 0x8 bytes long):
 
