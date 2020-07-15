@@ -1,4 +1,6 @@
-Ghost saved in time trial mode, definitely not save of inputs, for holding just up arrow save file is over 2 times longer
+Ghost is saved in time trial mode
+
+.rpl files are probably used for demo mode on welcome screen to play in background
 
 |Offset|Size|Description|
 |-|-|-|
