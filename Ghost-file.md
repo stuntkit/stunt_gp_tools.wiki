@@ -11,7 +11,7 @@ Ghost saved in time trial mode, definitely not save of inputs, for holding just 
 |0x18|0x4|`00 00 00 00`|
 |0x1C|0x4|Lap time, in thirds (seconds/60)|
 |0x20|0x4|car ID, doubled for some reason (both 2 bytes)|
-|0x24|0x2|Car livery|
+|0x24|0x2|Car livery (1-7)|
 |0x26|0x2|`0A 00`|
 |0x28|0x4|???|
 |0x2C|0x4|Player name, 3 chars and \0, `AAA` in .rpl files|
