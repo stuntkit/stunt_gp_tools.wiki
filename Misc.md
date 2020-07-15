@@ -4,6 +4,7 @@ In Polish version, because that's the only one I have:
     * it takes FPS value from one uint32_t which is always 0, so we would need to update it too
         * there is unused value that counts all frames
 * there is function setting version string in memory, that string is never used anywhere, but can be read in Cheat Engine
+    * my Polish version says `Version: Jun  7 2001 - 14:42:11`
 * V-sync is always on, surfaces are created in DirectDraw both for D3D and Glide, framerate is set to 0 forcing v-sync
     * Game can run on any framerate just fine
     * `disable framerate correction` assumes the monitor refresh rate is 60Hz, time delta is locked(?), so on 120Hz display everything will be 2 times faster
