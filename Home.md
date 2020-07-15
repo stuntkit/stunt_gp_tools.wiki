@@ -13,3 +13,4 @@ Welcome to the Stunt GP formats wiki!
     * [[config.cfg|Binary config file]]
     * [[setup.bin save file|Save file]]
     * [[ghostXX.bin|Ghost file]]
+* [[Misc|Misc]]
