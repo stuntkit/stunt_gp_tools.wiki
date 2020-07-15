@@ -9,3 +9,5 @@ In Polish version, because that's the only one I have:
     * Game can run on any framerate just fine
     * `disable framerate correction` assumes the monitor refresh rate is 60Hz, time delta is locked(?), so on 120Hz display everything will be 2 times faster
 * `UV fix` is only used in D3D, I don't know what it does
+
+* wads/fonts.wad: graphics24/fonts/index.txt - uses ISO-8859-1 encoding (tested in Polish version, YMMV)
