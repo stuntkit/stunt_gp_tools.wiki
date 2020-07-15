@@ -1,4 +1,4 @@
-Ghost saved in time trial mode
+Ghost saved in time trial mode, definitely not save of inputs, for holding just up arrow save file is over 2 times longer
 
 |Offset|Size|Description|
 |-|-|-|
@@ -16,8 +16,9 @@ Ghost saved in time trial mode
 |0x30|0xC|Zeroes|
 |-|-|-|
 |0x40|0x40|Zeroes|
-|0x80|till EOF| binary data pf some kind|
+|0x80|???| binary data of some kind|
 
 * Each level has 8 save slots, each slot is stored in different `save/CardXX` folder. In each level each separate map ghost is saved in `ghostYY.bin` file, where YY is the id of the map
 * .rpl files seems to be similar/identical, some stuff doesn't make sense yet.
-* All ghost files are 0x7530 (30000) bytes long
+* All ghost files are 0x7530 (30000) bytes long, padded with zeroes after ghost binary data
+    * could be trimmed?
