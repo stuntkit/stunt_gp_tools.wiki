@@ -18,14 +18,6 @@ Ghost saved in time trial mode
 |0x40|0x40|Zeroes|
 |0x80|till EOF| binary data pf some kind|
 
-
-
-# Additionally recognised data in .rpl files (rest should be the same as in ghost file)
-
-|Offset|Size|Description|
-|-|-|-|
-|0x3C|0x4|Size of whole .rpl file, in ghost file it's either in middle of the file or beyond EOF|
-
 * Each level has 8 save slots, each slot is stored in different `save/CardXX` folder. In each level each separate map ghost is saved in `ghostYY.bin` file, where YY is the id of the map
 * .rpl files seems to be similar/identical, some stuff doesn't make sense yet.
 * All ghost files are 0x7530 (30000) bytes long
