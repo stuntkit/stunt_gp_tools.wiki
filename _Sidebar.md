@@ -11,3 +11,4 @@
     * [[config.cfg|Binary config file]]
     * [[setup.bin|Save file]]
     * [[ghostXX.bin|Ghost file]]
+* [[Misc|Misc]]
