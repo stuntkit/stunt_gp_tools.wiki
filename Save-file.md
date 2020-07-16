@@ -11,7 +11,7 @@ Names written in **bold** are described in detail below the main table
 |0x0|0x4|File size, 0x211C|
 |0x4|0x4|**Checksum**|
 |-|-|-|
-|0x70|0x4|Camera 0-4 (close/medium/chasing/auto)|
+|0x70|0x4|Camera 1-4 (close/medium/chasing/auto)|
 |-|-|-|
 |0x7C|0x4|Music volume|
 |0x80|0x4|SFX volume|
