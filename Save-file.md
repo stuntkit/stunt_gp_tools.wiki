@@ -10,7 +10,15 @@ Names written in **bold** are described in detail below the main table
 |-|-|-|
 |0x0|0x4|File size, 0x211C|
 |0x4|0x4|**Checksum**|
-|-|-|-|
+|-|-|guestimates below|
+|0x8|0x1|Zero|
+|0x9|0x1D|???|
+|0x1E|0x3|Zeroes|
+|0x21|0x18|???|
+|0x39|0x4|Zeroes|
+|0x3D|30|???|
+|0x6D|0x3|Zeroes|
+|-|-|end|
 |0x70|0x4|Camera 1-4 (close/medium/chasing/auto)|
 |-|-|-|
 |0x78|0x4| ??? (0/1)|
@@ -21,7 +29,7 @@ Names written in **bold** are described in detail below the main table
 |0x90|0x4|Language id, in Polish version it's set to 1|
 |-|-|-|
 |0xFA|0x18|Connection between tracks in Arcade mode|
-|-|-|-|
+|0x112|0x2|Zeroes|
 |0x114|0x260|**Arcade mode**, 19 records, first one is unused (18 tracks in arcade)|
 |0x374|0x320|Arcade mode **records**, array with 100 elements|
 |0x694|0x50|Time trial **records** for ??? (id ?), array with 10 elements|
