@@ -13,8 +13,8 @@ Names written in **bold** are described in detail below the main table
 |-|-|guestimates below|
 |0x8|0x1|Zero|
 |0x9|0x1D|???|
-|0x1E|0x3|Zeroes|
-|0x21|0x18|???|
+|0x1E|0x2|Zeroes, Last one could be used for next segments(track are 1-based, but arrays are 0-based, so this would be always zero)|
+|0x21|0x18|Tracks???|
 |0x39|0x4|Zeroes|
 |0x3D|30|???|
 |0x6D|0x3|Zeroes|
