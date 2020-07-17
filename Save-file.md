@@ -13,6 +13,7 @@ Names written in **bold** are described in detail below the main table
 |-|-|-|
 |0x70|0x4|Camera 1-4 (close/medium/chasing/auto)|
 |-|-|-|
+|0x78|0x4| ??? (0/1)|
 |0x7C|0x4|Music volume|
 |0x80|0x4|SFX volume|
 |0x84|0x4|Graphics quality|
