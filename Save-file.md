@@ -17,7 +17,7 @@ Names written in **bold** are described in detail below the main table
 |0x7C|0x4|Music volume|
 |0x80|0x4|SFX volume|
 |0x84|0x4|Graphics quality|
-|-|-|-|
+|0x88|0x8|Zeroes|
 |0x90|0x4|Language id, in Polish version it's set to 1|
 |-|-|-|
 |0x114|0x260|**Arcade mode**, 19 records, first one is unused (18 tracks in arcade)|
