@@ -11,7 +11,7 @@ Ghost is saved in time trial mode
 |-|-|-|
 |0x14|0x4|`01 00 00 00`|
 |0x18|0x4|`00 00 00 00`|
-|0x1C|0x4|Lap time, in thirds (seconds/60)|
+|0x1C|0x4|Lap time, (saved as seconds/60)|
 |0x20|0x2|car ID|
 |0x22|0x2|doubled car ID, doesn't seem to do anything|
 |0x24|0x2|Car livery (1-7)|
