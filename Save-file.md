@@ -10,11 +10,12 @@ Names written in **bold** are described in detail below the main table
 |-|-|-|
 |0x0|0x4|File size, 0x211C|
 |0x4|0x4|**Checksum**|
-|0x8|0x16|Cars, first one is unused to have same indexes in table and car ID|
+|0x8|0x16|Cars???, first one is unused to have same indexes in table and car ID|
 |0x1E|0x2|Zeroes, Last one could be used for next segments(track are 1-based, but arrays are 0-based, so this would be always zero)|
-|0x20|0x19|Tracks, first one is unused to have same indexes in table and track ID|
-|0x39|0x3|Zeroes|
-|0x3C|0x31|???, first one is unused to have same indexes in table and ??? ID|
+|0x20|0x19|Tracks???, first one is unused to have same indexes in table and track ID|
+|0x39|0x2|Zeroes|
+|0x3C|0x16|Cars???first one is unused to have same indexes in table and ??? ID|
+|0x54|0x19|Tacks???, first one is unused to have same indexes in table and ??? ID|
 |0x6D|0x3|Zeroes|
 |0x70|0x4|Camera 1-4 (close/medium/chasing/auto)|
 |-|-|-|
