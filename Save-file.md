@@ -34,8 +34,8 @@ Names written in **bold** are described in detail below the main table
 |0xF1C|0xB00|**Championship**, array with 8 elements|
 |0x1A1C|0x320|looks like array of sorts, 25 elements of 0x20 bytes each, similar to Arcade|
 |0x1D3C|0x20|???, probably should be empty|
-|0x1D5C|0x50|Championship money or score **records**, array with 10 elements|
-|0x1DAC|0x50|Championship money or score **records**, array with 10 elements|
+|0x1D5C|0x50|Championship money **records**, array with 10 elements|
+|0x1DAC|0x50|Championship score **records**, array with 10 elements|
 |0x1DFC|0x320|Stunts mode **records**, sorted array with 100 elements|
 
 #### Checksum
