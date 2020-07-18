@@ -11,7 +11,7 @@ Names written in **bold** are described in detail below the main table
 |0x0|0x4|File size, 0x211C|
 |0x4|0x4|**Checksum**|
 |0x8|0x16|Cars???, first one is unused to have same indexes in table and car ID|
-|0x1E|0x2|Zeroes, Last one could be used for next segments(track are 1-based, but arrays are 0-based, so this would be always zero)|
+|0x1E|0x2|Zeroes, Last one could be used for next segments (track are 1-based, but arrays are 0-based, so this would be always zero)|
 |0x20|0x19|Tracks???, first one is unused to have same indexes in table and track ID|
 |0x39|0x3|Zeroes|
 |0x3C|0x16|Cars???first one is unused to have same indexes in table and ??? ID|
@@ -30,34 +30,9 @@ Names written in **bold** are described in detail below the main table
 |0x112|0x2|Zeroes|
 |0x114|0x260|**Arcade mode**, 19 records, first one is unused (18 tracks in arcade)|
 |0x374|0x320|Arcade mode **records**, array with 100 elements|
-|0x694|0x50|Time trial **records** for ??? (id ?), array with 10 elements|
-|0x6e8|0x50|Time trial **records** for ??? (id ?), array with 10 elements|
-|0x73C|0x50|Time trial **records** for Bank Job (id 2), array with 10 elements|
-|0x790|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0x7E4|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0x838|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0x88C|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0x8E0|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0x934|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0x98C|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0x9DC|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0xA30|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0xA84|0x54|Time trial **records** for ??? (id ?), array with 10 elements|
-|0xAD8|0x54|Time trial **records** for Curb City Circuit (id 13), array with 10 elements|
-|0xB2C|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xB80|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xBD4|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xC28|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xC7C|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xCD0|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xD24|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xD78|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xDCC|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xE20|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xE74|0x54|Time trial **records** for ??? (id ?) (guess), array with 10 elements|
-|0xEC8|0x54|???, probably should be empty, looks like space prepared for unfinished track|
+|0x694|0x888|Time trial **records**, array of 26 elements (first and last one unused, first one is filled with default value, last one is zeroed)|
 |0xF1C|0xB00|**Championship**, array with 8 elements|
-|0x1A1C|0x320|looks like array of sorts|
+|0x1A1C|0x320|looks like array of sorts, 25 elements of 0x20 bytes each, similar to Arcade|
 |0x1D3C|0x20|???, probably should be empty|
 |0x1D5C|0x50|Championship money or score **records**, array with 10 elements|
 |0x1DAC|0x50|Championship money or score **records**, array with 10 elements|
@@ -99,10 +74,17 @@ After first record there is empty one and after that second record. All of them 
 |0x4|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 
 #### Records for time trials
-At the beginning of each table there is `00 00 00 00` spacer
+There are 26 elements, each one is 0x54 bytes long,
+
+|Offset|Size|Description|
+|-|-|-|
+|0x0|0x4|Unknown|
+|0x4|0x50|Array of records, see singular record below|
 
 |Offset|Size|Description|
 |-|-|-|
 |0x0|0x4|Time, something similar to time_t|
 |0x4|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
+
+Element 0 is unused and filled with default values (time 2 minutes, name`...`), last one (element 25) is empty, all bytes are set to zero
 
