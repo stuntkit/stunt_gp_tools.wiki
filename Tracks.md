@@ -4,7 +4,6 @@ Polish names were added temporarily, it helps me with digging in my version
 
 | ID | Name | Name in PL | Flag | Country | Number | Type | Notes |
 |-|-|-|-|-|-|-|-|
-| default | Arena? |  |  |  |  |  | it's not showed anywhere in a game, might store arena for Stunt mode |
 | 1 | Crazy Straights | Szalone proste | Red | France | 6 | Stunts? |  |
 | 2 | Bank Job? | Odskok | Red | Japan | 4 | Handling? |  |
 | 3 | Tubular hell | Piekło rurowe | Blue | Japan | 7 | Stunts |  |
