@@ -26,7 +26,7 @@ Names written in **bold** are described in detail below the main table
 |0x88|0x8|Zeroes|
 |0x90|0x4|Language id, in Polish version it's set to 1|
 |-|-|-|
-|0xFA|0x18|Connection between tracks in Arcade mode|
+|0xFA|0x18|Connection between tracks in Arcade mode, each is stored as byte (0/1), read from left to right, top to bottom on the map|
 |0x112|0x2|Zeroes|
 |0x114|0x260|**Arcade mode**, 19 records, first one is unused (18 tracks in arcade)|
 |0x374|0x320|Arcade mode **records**, array with 100 elements|
