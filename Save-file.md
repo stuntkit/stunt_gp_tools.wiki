@@ -41,7 +41,7 @@ Names written in **bold** are described in detail below the main table
 #### Checksum
 Read whole file, set bytes 0x4-0x7 to 0 (whole checksum), then loop over all bytes `hash = int(data[i]) + ( hash >> 0x1D | ((hash << 3) % 2^32))`
 
-#### Arcade mode (offsets for 1st element, each element is 0x8 bytes long):
+#### Arcade mode (offsets for 1st element, each element is 0x20 bytes long):
 
 |Offset|Size|Description|
 |-|-|-|
