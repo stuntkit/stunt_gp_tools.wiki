@@ -5,6 +5,7 @@ Welcome to the Stunt GP formats wiki!
 * [[Music used in the game|Music]]
 * [[Tracks|Tracks]]
 * [[Cars|Cars]]
+* [[Arcade]]
 * File formats
     * [[.wad (Worms .dir)|.dir format]]
     * [[.pc|.PC format]]
