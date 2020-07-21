@@ -3,6 +3,7 @@
 * [[Music|Music]]
 * [[Tracks|Tracks]]
 * [[Cars|Cars]]
+* [[Arcade]]
 * File formats
     * [[.wad|.dir format]]
     * [[.pc|.PC format]]
