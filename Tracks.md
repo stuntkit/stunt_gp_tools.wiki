@@ -20,7 +20,7 @@ Polish names were added temporarily, it helps me with digging in my version
 | 14 | Waterfront Dash | Wypad nad morze | Red | Italy | 9 | Curves? |  |
 | 15 | Freefall Freeway | Opadająca autostrada | Blue | Spain | 6 | Night |  |
 | 16 | High Roller | Zrolowany | Red | Germany | 7 | Curves? |  |
-| 17 | High Fly Clearway | Trasa wyskokowa | Green | Japan | 9 | Sand |  |
+| 17 | High Fly Clearway | Wyskokowa trasa | Green | Japan | 9 | Sand |  |
 | 18 | Helipad Heights | Lotnicze odloty | Blue | USA | 6 | Stunts |  |
 | 19 | Sunken Sights | Zatopione ścieżki | Green | Spain | 6 | Night |  |
 | 20 | Dust Buster | Proch i pył | Green | Japan | 4 | Sand |  |
