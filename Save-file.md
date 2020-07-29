@@ -84,6 +84,7 @@ Each is 0x10 bytes long, first and last part ids determine available parts: <fir
 Order of parts in array:
 
 |No.|Name|
+|-|-|
 |1|Shocks|
 |2|Battery|
 |3|Engine|
