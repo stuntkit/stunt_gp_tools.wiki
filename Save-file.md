@@ -60,8 +60,9 @@ After first record there is empty one and after that second record. All of them 
 
 |Offset|Size|Description|
 |-|-|-|
-|0x0|0x4|Always set to 1 for created saves, might indicate if data exists|
+|0x0|0x4|Indicate if save exists (0/1)|
 |0x4|0x4|Player name, 3chars + \0|
+|0x8|0x4|Tour???|
 |-|-|-|
 |0xC|0x4|Money|
 |0x10|0x4|Car id|
@@ -86,8 +87,18 @@ After first record there is empty one and after that second record. All of them 
 |-|-|-|
 |0xF4|0x4|Drive system (FWD/RWD/4x4)|
 |-|-|-|
-|0x108|0x4|Sponsor|
+|0x100|0x10|Individual cars, array with 6 elements, 1st element is always player, unknown order of rest|
+
+##### Individual cars
+Each element is 0x10 bytes long
+
+|Offset|Size|Description|
 |-|-|-|
+|0x0|0x4|Won races?|
+|0x4|0x4|Score|
+|0x8|0x4|Sponsor|
+|0xC|0x4|??? Might be starting position|
+
 
 #### Records:
 
