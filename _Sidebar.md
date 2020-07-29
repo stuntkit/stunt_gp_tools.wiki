@@ -4,6 +4,7 @@
 * [[Tracks|Tracks]]
 * [[Cars|Cars]]
 * [[Arcade]]
+* [[Championship]]
 * File formats
     * [[.wad|.dir format]]
     * [[.pc|.PC format]]
