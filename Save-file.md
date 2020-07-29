@@ -60,7 +60,7 @@ After first record there is empty one and after that second record. All of them 
 
 |Offset|Size|Description|
 |-|-|-|
-|0x0|0x4|???|
+|0x0|0x4|Always set to 1 for created saves, might indicate if data exists|
 |0x4|0x4|Player name, 3chars + \0|
 |-|-|-|
 |0xC|0x4|Money|
