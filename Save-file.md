@@ -63,6 +63,8 @@ After first record there is empty one and after that second record. All of them 
 |0x0|0x4|???|
 |0x4|0x4|Player name, 3chars + \0|
 |-|-|-|
+|0x10|0x4|Car id|
+|-|-|-|
 |0xC|0x4|Money|
 |-|-|-|
 
