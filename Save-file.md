@@ -41,29 +41,29 @@ Names written in **bold** are described in detail below the main table
 #### Checksum
 Read whole file, set bytes 0x4-0x7 to 0 (whole checksum), then loop over all bytes `hash = int(data[i]) + ( hash >> 0x1D | ((hash << 3) % 2^32))`
 
-#### Arcade mode (offsets for 1st element, each element is 0x20 bytes long):
+#### Arcade mode (each element is 0x20 bytes long):
 
 |Offset|Size|Description|
 |-|-|-|
-|0x314|0x4|lap time, def `20 1C 00 00`|
-|0x318|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
-|0x31C|0x4|total time, def `A08C0000`|
-|0x320|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
-|0x324|0x4|???, def 0 |
-|0x328|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
-|0x32C|0x4|Stunts score, def 0|
-|0x330|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
+|0x0|0x4|lap time, def `20 1C 00 00`|
+|0x4|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
+|0x8|0x4|total time, def `A08C0000`|
+|0xC|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
+|0x10|0x4|???, def 0 |
+|0x14|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
+|0x18|0x4|Stunts score, def 0|
+|0x1C|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 
 After first record there is empty one and after that second record. All of them are very close to records array, how it it inserted then?
 
-#### Championship (offsets for 1st slot, each slot is 0x160 bytes long):
+#### Championship (each slot is 0x160 bytes long):
 
 |Offset|Size|Description|
 |-|-|-|
-|0xF1C|0x4|???|
-|0xF20|0x4|Player name, 3chars + \0|
+|0x0|0x4|???|
+|0x4|0x4|Player name, 3chars + \0|
 |-|-|-|
-|0xF28|0x4|Money|
+|0xC|0x4|Money|
 |-|-|-|
 
 #### Records:
@@ -83,7 +83,7 @@ There are 26 elements, each one is 0x54 bytes long,
 
 |Offset|Size|Description|
 |-|-|-|
-|0x0|0x4|Time, something similar to time_t|
+|0x0|0x4|Time, (saved as seconds/60)|
 |0x4|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 
 Element 0 is unused and filled with default values (time 2 minutes, name`...`), last one (element 25) is empty, all bytes are set to zero
