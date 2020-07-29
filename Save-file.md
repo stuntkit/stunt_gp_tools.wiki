@@ -86,6 +86,8 @@ After first record there is empty one and after that second record. All of them 
 |-|-|-|
 |0xF4|0x4|Drive system (FWD/RWD/4x4)|
 |-|-|-|
+|0x108|0x4|Sponsor|
+|-|-|-|
 
 #### Records:
 
