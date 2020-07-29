@@ -67,27 +67,34 @@ After first record there is empty one and after that second record. All of them 
 |0xC|0x4|Money|
 |0x10|0x4|Car id|
 |-|-|-|
-|0x54|0x4|Shocks id|
+|0x50|0xB0|**Car parts**, array of 11 elements|
+|0x100|0x60|**Individual cars**, array with 6 elements, 1st element is always player, unknown order of rest|
+
+
+##### Car parts
+Each is 0x10 bytes long, first and last part ids determine available parts: <first id, last id>
+
+|Offset|Size|Description|
 |-|-|-|
-|0x64|0x4|Battery id|
-|-|-|-|
-|0x74|0x4|Engine|
-|-|-|-|
-|0x84|0x4|Chassis|
-|-|-|-|
-|0x94|0x4|BMS|
-|-|-|-|
-|0xA4|0x4|Brakes|
-|-|-|-|
-|0xc4|0x4|Gearbox|
-|-|-|-|
-|0xD4|0x4|Boost|
-|-|-|-|
-|0xE4|0x4|Tyres|
-|-|-|-|
-|0xF4|0x4|Drive system (FWD/RWD/4x4)|
-|-|-|-|
-|0x100|0x60|*Individual cars*, array with 6 elements, 1st element is always player, unknown order of rest|
+|0x0|0x4|???|
+|0x0|0x4|Current part id|
+|0x0|0x4|id of first part|
+|0x0|0x4|id of last part|
+
+Order of parts in array:
+
+|No.|Name|
+|1|Shocks|
+|2|Battery|
+|3|Engine|
+|4|Chassis|
+|5|BMS|
+|6|Brakes|
+|7|Unused, might have been horns|
+|8|Gearbox|
+|9|Boost|
+|10|Tyres|
+|11|Drive system|
 
 ##### Individual cars
 Each element is 0x10 bytes long
