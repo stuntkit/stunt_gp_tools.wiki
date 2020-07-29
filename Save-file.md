@@ -2,7 +2,7 @@ There is one unfinished Okteta structure with some recognized values
 
 Save file stores top scores, unlocked tracks/cars etc., sound volume (is setup.bin exists volumes from `game.cfg` is not used), current language, camera settings, but it doesn't seem to store graphics quality
 
-Time - time/60 = seconds.miliseconds; 2181/60 = 36.35
+Time - time/60 = seconds.milliseconds; 2181/60 = 36.35
 
 Names written in **bold** are described in detail below the main table
 
@@ -15,7 +15,7 @@ Names written in **bold** are described in detail below the main table
 |0x20|0x19|Tracks, first one is unused to have same indexes in table and track ID|
 |0x39|0x3|Zeroes|
 |0x3C|0x16|Cars???, seems unused, first one is unused to have same indexes in table and ??? ID|
-|0x54|0x19|Tacks???, seems unused, first one is unused to have same indexes in table and ??? ID|
+|0x54|0x19|Tracks???, seems unused, first one is unused to have same indexes in table and ??? ID|
 |0x6D|0x3|Zeroes|
 |0x70|0x4|Camera 1-4 (close/medium/chasing/auto)|
 |-|-|-|
@@ -87,7 +87,7 @@ After first record there is empty one and after that second record. All of them 
 |-|-|-|
 |0xF4|0x4|Drive system (FWD/RWD/4x4)|
 |-|-|-|
-|0x100|0x10|Individual cars, array with 6 elements, 1st element is always player, unknown order of rest|
+|0x100|0x60|*Individual cars*, array with 6 elements, 1st element is always player, unknown order of rest|
 
 ##### Individual cars
 Each element is 0x10 bytes long
