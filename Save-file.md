@@ -15,6 +15,7 @@ Names written in **bold** are described in detail below the main table
 |0x20|0x19|Tracks, first one is unused to have same indexes in table and track ID|
 |0x39|0x3|Zeroes|
 |0x3C|0x16|Cars???, seems unused, first one is unused to have same indexes in table and ??? ID|
+|0x52|0x2|Zeroes|
 |0x54|0x19|Tracks???, seems unused, first one is unused to have same indexes in table and ??? ID|
 |0x6D|0x3|Zeroes|
 |0x70|0x4|Camera 1-4 (close/medium/chasing/auto)|
