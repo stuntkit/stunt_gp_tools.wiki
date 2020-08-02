@@ -1,5 +1,5 @@
 ```
-??    ??    ??    ??    16    ??  you can win this car
+??    ??    ??    14    16    ??  you can win this car
 --------------------------------
 08    05    17    21    14    10  each track id
   \  /  \  /  \  /  \  /  \  /
