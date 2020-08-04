@@ -5,7 +5,7 @@ Polish names were added temporarily, it helps me with digging in my version
 | ID | Name | Name in PL | Flag | Country | Number | Type | Notes |
 |-|-|-|-|-|-|-|-|
 | 1 | Crazy Straights | Szalone proste | Red | France | 6 | Stunts? |  |
-| 2 | Bank Job? | Odskok | Red | Japan | 4 | Handling? |  |
+| 2 | Bank Job | Odskok | Red | Japan | 4 | Handling? |  |
 | 3 | Tubular hell | Piekło rurowe | Blue | Japan | 7 | Stunts |  |
 | 4 | Curbed Heights | Znoje i wyboje | Red | France | 6 | Handling? |  |
 | 5 | Flying Finish | Końcowy odlot | Blue | Italy | 8 | Stunts |  |
@@ -26,5 +26,5 @@ Polish names were added temporarily, it helps me with digging in my version
 | 20 | Dust Buster | Proch i pył | Green | Japan | 4 | Sand |  |
 | 21 | Twin Loop Circuit | Podwójna pętelka | Blue | Germany | 8 | Loops |  |
 | 22 | Snake Storm | Zakręcony | Blue | Germany | 6 | Loops |  |
-| 23 | Sky Top Speed | Droga do nieba | Red | USA | 4 | Handling? |  |
+| 23 | Skytop Speed | Droga do nieba | Red | USA | 4 | Handling? |  |
 | 24 | The Chronozone | Czasoprzestrzeń | Red | France | 4 | Handling? |  |
