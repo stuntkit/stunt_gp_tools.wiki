@@ -24,7 +24,8 @@ Names written in **bold** are described in detail below the main table
 |0x7C|0x4|Music volume|
 |0x80|0x4|SFX volume|
 |0x84|0x4|Graphics quality|
-|0x88|0x8|Zeroes|
+|0x88|0x4|x image offset, can be set to <-31, 31> in hidden menu, unsigned|
+|0x8C|0x4|y image offset, can be set to <-31, 31> in hidden menu, unsigned|
 |0x90|0x4|Language id, in Polish version it's set to 1|
 |-|-|-|
 |0xFA|0x18|Connections between tracks in Arcade mode, each is stored as byte (0/1), read from left to right, top to bottom on the map|
