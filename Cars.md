@@ -24,9 +24,9 @@ Polish names were added temporarily, it helps me with digging in my version
 | 20 | Team Machine | Team | Team Specials |  |
 | 21 | ? | Kaskader |  | Used only in stunts mode, modified version of Sky Hawk? |
 
-| Group | Type |
-|-|-|
-| Wild Wheels | Off Roader |
-| Aero Blasters | Stunt Car |
-| Speed Demons | Racer |
-| Team Specials | Prototype |
+| Group | Type | Colour|
+|-|-|-|
+| Wild Wheels | Off Roader |Orange|
+| Aero Blasters | Stunt Car |Green|
+| Speed Demons | Racer |Blue|
+| Team Specials | Prototype ||
