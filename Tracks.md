@@ -1,4 +1,6 @@
-Flag, country, number and type read from catalog pages, I don't know what Flag colour and number means
+Flag, country, number and type read from catalog pages, I don't know what number means
+
+Flag colour corresponds to [[Cars]] group
 
 Polish names were added temporarily, it helps me with digging in my version
 
