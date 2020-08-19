@@ -8,4 +8,4 @@
 
 Various: 
 
-* in Polish edition 'credits' menu is missing 
+* in Polish edition 'credits' menu button is missing, but the menu can be opened with Cheat Engine
