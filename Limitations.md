@@ -1,5 +1,5 @@
 * On Windows 10
-    * Resolution limit in D3D mode is 1920x1200
+    * Resolution limit in D3D mode is 1920x1200, probably old DirectX limitation
     * Both D3D and Glide versions limit max resolution to 2048x2048, can be overriden with dgVoodoo
     * game won't start with any gamepad/driving wheel plugged in, works under Windows XP and Wine
 
