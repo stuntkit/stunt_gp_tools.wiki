@@ -2,6 +2,8 @@ There is one unfinished Okteta structure with some recognized values
 
 Save file stores top scores, unlocked tracks/cars etc., sound volume (is setup.bin exists volumes from `game.cfg` is not used), current language, camera settings, but it doesn't seem to store graphics quality
 
+setup.bin is by default saved to save/card00, however when the game starts it checks for first cardXX folder with that file. IT may happen thet there is no setup.bin file in card00 and one exists in card01. In this case game will use that file.
+
 Time - time/60 = seconds.milliseconds; 2181/60 = 36.35
 
 Names written in **bold** are described in detail below the main table
