@@ -5,7 +5,7 @@ Windows 10 have some problems running this game, some ideas how to fix that belo
     files to SGP folder
     * You can run `dgVoodooCpl.exe` to configure some options of dgVoodoo, like resolution
     * Run Stunt GP config and change Rendering from `DirectX` to `Glide`
-* disconnect all gamepads and driving wheels
+* disconnect all gamepads and driving wheels, it won't start with any connected
 * Enable DirectPlay (and hopefully DirectDraw)
     * `Win+R`, type in `appwiz.cpl` to enter `Programs and Features`
     * There should be `DirectPlay` under something like "older version features"
