@@ -16,4 +16,4 @@ In Polish version, because that's the only one I have:
 * It was compiled with Visual C++ 6.0, so it was made probably in Visual Studio 6.0
 * There are exported functions with names that would imply usage of IBM Rational Purify debugger, however they don't do much except for incrementing one variable after being called.
 
-* `game.cfg` stores path to game assets in `GAMELOCATION` key. By default it's set to installation path, e.g. 'C:\Team17\SGP`, but it can also be set to dot (`.`) to allow for portable version of the game. The path still might require no spaces in it to run
+* `game.cfg` stores path to game assets in `GAMELOCATION` key. By default it's set to installation path, e.g. `C:\Team17\SGP`, but it can also be set to dot (`.`) to allow for portable version of the game. The path still might require no spaces in it to run
