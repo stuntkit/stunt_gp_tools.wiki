@@ -12,7 +12,6 @@ In Polish version, because that's the only one I have:
 
 * wads/fonts.wad: graphics24/fonts/index.txt - uses ISO-8859-1 encoding (tested in Polish version, YMMV)
 
-
 * It was compiled with Visual C++ 6.0, so it was made probably in Visual Studio 6.0
 * There are exported functions with names that would imply usage of IBM Rational Purify debugger, however they don't do much except for incrementing one variable after being called.
 
