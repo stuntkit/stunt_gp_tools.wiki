@@ -1,5 +1,7 @@
 Windows 10 have some problems running this game, some ideas how to fix that below (still won't fix problem for everyone):
 
+* First of all, run configure.exe, try to run the game before you edit game.cfg manually
+    * Setting resolution above 19200x1200 will crash the game on start
 * use [dgVoodoo](http://www.dege.freeweb.hu/) and the game in Glide mode
     * when you download it, copy `dgVoodoo.conf`, `dgVoodooCpl.exe`, and `3Dfx/x86/Glide3x.dll` (copy only file, not the folder structure)
     files to SGP folder
