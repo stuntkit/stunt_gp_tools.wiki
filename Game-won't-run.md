@@ -11,4 +11,4 @@ Windows 10 have some problems running this game, some ideas how to fix that belo
     * `Win+R`, type in `appwiz.cpl` to enter `Programs and Features`
     * There should be `DirectPlay` under something like "older version features"
 * `Win+R`, type in `dxdiag` and check on screen tab if DirectDraw acceleration is on
-* When in doubt, https://stackoverflow.com/a/43323140/14059174
+* When in doubt, https://stackoverflow.com/a/43323140/14059174 and search for "StuntGP_D3D.exe"/"StuntGP_Glide.exe"
