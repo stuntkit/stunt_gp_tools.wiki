@@ -6,7 +6,7 @@ Windows 10 have some problems running this game, some ideas how to fix that belo
     * You can run `dgVoodooCpl.exe` to configure some options of dgVoodoo, like resolution
     * Run Stunt GP config and change Rendering from `DirectX` to `Glide`
 * It might not start with gamepad or driving wheel connected
-    * Potential fix: https://stackoverflow.com/questions/36727331/faulting-module-name-vrfcore-dll-version-6-3-9600-16384-and-exception-code/43323140
+    * Potential fix: https://stackoverflow.com/a/43323140/14059174
 * Enable DirectPlay (and hopefully DirectDraw)
     * `Win+R`, type in `appwiz.cpl` to enter `Programs and Features`
     * There should be `DirectPlay` under something like "older version features"
