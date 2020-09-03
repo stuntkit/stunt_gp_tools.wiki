@@ -1,0 +1,1 @@
+Collection of links available at https://sgp.halamix2.pl/
