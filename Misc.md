@@ -10,7 +10,8 @@ In Polish version, because that's the only one I have:
     * `disable framerate correction` assumes the monitor refresh rate is 60Hz, time delta is locked(?), so on 120Hz display everything will be 2 times faster
 * `UV fix` is only used in D3D, I don't know what it does
 
-* wads/fonts.wad: graphics24/fonts/index.txt - uses ISO-8859-1 encoding (tested in Polish version, YMMV)
+* wads/fonts.wad: `graphics24/fonts/index.txt` - uses ISO-8859-1 encoding (tested in Polish version, YMMV)
+    * Although it seems that only `graphics24/fontsP` is used and not `graphics24/fonts`, fontsP stores text in UTF-16
 
 * It was compiled with Visual C++ 6.0, so it was made probably in Visual Studio 6.0
 * There are exported functions with names that would imply usage of IBM Rational Purify debugger, however they don't do much except for incrementing one variable after being called.
