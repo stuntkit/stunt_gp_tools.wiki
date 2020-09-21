@@ -80,9 +80,9 @@ Each is 0x10 bytes long, first and last part ids determine available parts: <fir
 |Offset|Size|Description|
 |-|-|-|
 |0x0|0x4|???|
-|0x0|0x4|Current part id|
-|0x0|0x4|id of first part|
-|0x0|0x4|id of last part|
+|0x4|0x4|Current part id|
+|0x8|0x4|id of first part|
+|0xc|0x4|id of last part|
 
 Order of parts in array:
 
