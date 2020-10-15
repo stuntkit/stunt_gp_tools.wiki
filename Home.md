@@ -1,6 +1,7 @@
 Welcome to the Stunt GP formats wiki!
 
 * [[The game won't boot on Windows 10 :(|Game won't run]]
+* [[Configuration]]
 * [[Game engine limitations|Limitations]]
 * [[Music used in the game|Music]]
 * [[Tracks|Tracks]]
