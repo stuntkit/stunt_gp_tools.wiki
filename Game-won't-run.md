@@ -17,5 +17,4 @@ Windows 10 have some problems running this game, some ideas how to fix that belo
     * There should be `DirectPlay` under something like "older version features"
 * `Win+R`, type in `dxdiag` and check on screen tab if DirectDraw acceleration is on
 * When in doubt, https://stackoverflow.com/a/43323140/14059174 and search for "StuntGP_D3D.exe"/"StuntGP_Glide.exe"
-
 * If the game loads but you can't exit to main menu  or some weird things happen check if you have folders `save\card00` to `save\card07` present inside SGP folder
