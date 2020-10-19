@@ -23,4 +23,3 @@ Everything is in little endian
 * place for path is 200 bytes long, it's ASCII string terminated by "\0".
     * Windows reads PATH from registry in UTF-16 and writes it to this field and later converts it in-place to ASCII, leaving some garbage after string terminator
         * Considering that, if path is longer than 99 then is will probably overwrite the rest of the file, this shouldn't matter in original config.exe, but please take it into account when reading from registry
-        * Whole file is 0xF8 bytes long, so theoretically original config.exe should support paths up to 124 chars on modern systems
