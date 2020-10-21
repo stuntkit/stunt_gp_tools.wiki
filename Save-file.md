@@ -69,8 +69,10 @@ After first record there is empty one and after that second record. All of them 
 |0x8|0x4|Tour???|
 |0xC|0x4|Money|
 |0x10|0x4|Car id|
-|-|-|-|
-|0x50|0xB0|**Car parts**, array of 11 elements|
+|0x14|0x4|???|
+|0x18|0x4|???|
+|0x1C|0x4|???|
+|0x20|0xE0|**Car parts**, array of 11 elements|
 |0x100|0x60|**Individual cars**, array with 6 elements, 1st element is always player, unknown order of rest|
 
 
@@ -79,26 +81,29 @@ Each is 0x10 bytes long, first and last part ids determine available parts: <fir
 
 |Offset|Size|Description|
 |-|-|-|
-|0x0|0x4|???|
-|0x4|0x4|Current part id|
-|0x8|0x4|id of first part|
-|0xc|0x4|id of last part|
+|0x0|0x4|??? Set to 1 for all elements, even unused|
+|0x4|0x4|Current part id, 0 for unused|
+|0x8|0x4|id of first part, 0 for unused|
+|0xc|0x4|id of last part, 0 for unused|
 
 Order of parts in array:
 
 |No.|Name|
 |-|-|
-|1|Shocks|
-|2|Battery|
-|3|Engine|
-|4|Chassis|
-|5|BMS|
-|6|Brakes|
-|7|Unused, might have been horns|
-|8|Gearbox|
-|9|Boost|
-|10|Tyres|
-|11|Drive system|
+|0|Unused|
+|1|Unused|
+|2|Unused|
+|3|Shocks|
+|4|Battery|
+|5|Engine|
+|6|Chassis|
+|7|BMS|
+|8|Brakes|
+|9|Unused, might have been horns, set to (1, 0, 1, 5)|
+|10|Gearbox|
+|11|Boost|
+|12|Tyres|
+|13|Drive system|
 
 ##### Individual cars
 Each element is 0x10 bytes long
@@ -109,6 +114,21 @@ Each element is 0x10 bytes long
 |0x4|0x4|Score|
 |0x8|0x4|Sponsor|
 |0xC|0x4|??? Might be starting position|
+
+#### 0x1A1C stuff:
+
+Element at last index is not used, races 1-20 are sorted from 20 to 1, so after 1st race there is one entry near end of the table (minus one unused entry)
+
+|Offset|Size|Description|
+|-|-|-|
+|0x0|0x4|lap time, def `20 1C 00 00`|
+|0x4|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
+|0x8|0x4|total time, def `A08C0000`|
+|0xC|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
+|0x10|0x4|???, def 0 |
+|0x14|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
+|0x18|0x4|Stunts score, def 0|
+|0x1C|0x4|Player name, 3chars + \0, set to `...\x00` for empty scores|
 
 
 #### Records:
