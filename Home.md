@@ -7,6 +7,7 @@ Welcome to the Stunt GP formats wiki!
 * [[Music used in the game|Music]]
 * [[Tracks|Tracks]]
 * [[Cars|Cars]]
+* [[Stunts]]
 * [[Arcade]]
 * [[Championship]]
 * File formats
