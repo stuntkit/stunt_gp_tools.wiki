@@ -20,7 +20,7 @@
 |text_stunt_barrel_roll|BARREL ROLL!|BECZKA!||
 |text_stunt_powerslide|POWERSLIDE|MEGAŚLIZG||
 |text_stunt_slide|SLIDE|ŚLIZG||
-|text_stunt_grind|GRIND|TARKA||
+|text_stunt_grind|GRIND|TARKA|Grind alongside the edge of a track|
 |text_stunt_hop|HOP|HOPA||
 |text_stunt_air|NICE AIR!|LOT!||
 |text_stunt_bigair|BIG AIR!|ODLOT!||
