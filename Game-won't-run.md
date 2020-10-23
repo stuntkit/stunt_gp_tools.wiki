@@ -1,6 +1,6 @@
 Windows 10 have some problems running this game, some ideas how to fix that below (still won't fix problem for everyone):
 * First of all, run configure.exe, try to run the game before you edit game.cfg manually
-    * Setting resolution above 19200x1200 will crash the game on start
+    * Setting resolution above 1920x1200 will crash the game on start
 * The game won't run without administrator privileges if it was installed to `Program Files`
     * Game installer by default suggests `C:\Team17\SGP` and it's working reliably
 * Game might not start if there are spaced in the path
