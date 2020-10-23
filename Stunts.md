@@ -39,3 +39,4 @@
 |text_stunt_halftwistright|HALF TWIST RIGHT|PRAWY PÓŁ TWISTER||
 |text_stunt_burnrubber|BURNING RUBBER|DYM Z KÓŁ!||
 |text_stunt_smartstart|NOT USED|||
+|text_trick_start|TRICK START!|TRIK START!|Technically not a stunt; Performed by repeatedly pressing acceleration before the race begins, grants free boost|
