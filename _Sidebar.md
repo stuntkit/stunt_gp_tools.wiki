@@ -1,9 +1,11 @@
 * [[The game won't run on Windows 10|Game won't run]]
 * [[Configuration]]
+* [[Controls]]
 * [[Game engine limitations|Limitations]]
 * [[Music|Music]]
 * [[Tracks|Tracks]]
 * [[Cars|Cars]]
+* [[Stunts]]
 * [[Arcade]]
 * [[Championship]]
 * File formats
