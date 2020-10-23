@@ -20,7 +20,7 @@
 |text_stunt_barrel_roll|BARREL ROLL!|BECZKA!||
 |text_stunt_powerslide|POWERSLIDE|MEGAŚLIZG||
 |text_stunt_slide|SLIDE|ŚLIZG||
-|text_stunt_grind|GRIND|TARKA|Grind alongside the edge of a track|
+|text_stunt_grind|GRIND|TARKA|Grind alongside the curb|
 |text_stunt_hop|HOP|HOPA||
 |text_stunt_air|NICE AIR!|LOT!||
 |text_stunt_bigair|BIG AIR!|ODLOT!||
@@ -39,4 +39,4 @@
 |text_stunt_halftwistright|HALF TWIST RIGHT|PRAWY PÓŁ TWISTER||
 |text_stunt_burnrubber|BURNING RUBBER|DYM Z KÓŁ!||
 |text_stunt_smartstart|NOT USED|||
-|text_trick_start|TRICK START!|TRIK START!|Technically not a stunt; Performed by repeatedly pressing acceleration before the race begins, grants free boost|
+|text_trick_start|TRICK START!|TRIK START!|Technically not a stunt; rrepeatedly press gas before the race begins, grants free boost|
