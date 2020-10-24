@@ -12,6 +12,7 @@ Windows 10 have some problems running this game, some ideas how to fix that belo
     * Run Stunt GP config and change Rendering from `DirectX` to `Glide`
 * It might not start with gamepad or driving wheel connected
     * Potential fix: https://stackoverflow.com/a/43323140/14059174
+* Update DirectX?
 * Enable DirectPlay (and hopefully DirectDraw)
     * `Win+R`, type in `appwiz.cpl` to enter `Programs and Features`
     * There should be `DirectPlay` under something like "older version features"
