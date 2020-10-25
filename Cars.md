@@ -14,7 +14,7 @@ Polish names were added temporarily, it helps me with digging in my version
 | 10 | Sand Shark | Rekin | Wild Wheels |  |
 | 11 | The Brute | Twardziel | Wild Wheels |  |
 | 12 | Wild Dart | Strzała | Aero Blasters |  |
-| 13 | Racing Bull | Wściekły | Wild Wheels |  |
+| 13 | Racing Bull | Wściekły Byk | Wild Wheels |  |
 | 14 | Flying Mantis | Modliszka | Aero Blasters |  |
 | 15 | Stunt Moneky | Małpa | Aero Blasters |  |
 | 16 | Inferno | Demon | Speed Demons |  |
