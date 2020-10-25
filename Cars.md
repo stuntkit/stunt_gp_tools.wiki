@@ -19,7 +19,7 @@ Polish names were added temporarily, it helps me with digging in my version
 | 15 | Stunt Moneky | Małpa | Aero Blasters |  |
 | 16 | Inferno | Demon | Speed Demons | Unlocked in Arcade mode |
 | 17 | Forkster | Widelec | Team Specials | Unlocked in Arcade mode or by finishing 2nd in 21st race of Championship |
-| 18 | Worms Mobile | Autoworm | Team Specials | Unlocked in Championship mode |
+| 18 | Worms Mobile | Autoworm | Team Specials | Unlocked in Championship mode or by getting 30000 points in stunts mode |
 | 19 | Formula 17 | Formuła 17 | Team Specials |  |
 | 20 | Team Machine | Team | Team Specials |  |
 | 21 | ? | Kaskader |  | Used only in stunts mode, modified version of Sky Hawk? |
