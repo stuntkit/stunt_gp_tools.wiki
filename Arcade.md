@@ -9,3 +9,4 @@
         \  /  \  /  \  /
          20    06    02
 ```
+For creating all connections player will get cars 12, 13, and 17
