@@ -81,7 +81,7 @@ Each is 0x10 bytes long, first and last part ids determine available parts: <fir
 
 |Offset|Size|Description|
 |-|-|-|
-|0x0|0x4|??? Set to 1 for all elements, even unused|
+|0x0|0x4|If the part was changed, set to 1 after each race, set to 0 when part was changed or with clean championship save|
 |0x4|0x4|Current part id, 0 for unused|
 |0x8|0x4|id of first part, 0 for unused|
 |0xc|0x4|id of last part, 0 for unused|
