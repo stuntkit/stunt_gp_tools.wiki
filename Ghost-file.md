@@ -1,4 +1,4 @@
-Ghost is saved in time trial mode
+Ghosts are saved in time trial mode
 
 .rpl files are probably used for demo mode on welcome screen to play in background
 
