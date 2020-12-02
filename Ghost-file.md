@@ -4,6 +4,8 @@ Ghosts are saved in time trial mode
 
 |Offset|Size|Description|
 |-|-|-|
+|0x0|0x2|Usually is set to 1, but on track9.rpl it's set to 0; value 2 should also do something|
+|0x2|0x2|??|
 |-|-|-|
 |0x4|0x4|`14 00 00 00`|
 |-|-|-|
@@ -15,7 +17,7 @@ Ghosts are saved in time trial mode
 |0x20|0x2|car ID|
 |0x22|0x2|doubled car ID, doesn't seem to do anything|
 |0x24|0x2|Car livery (1-7)|
-|0x26|0x2|`0A 00`|
+|0x26|0x2|`0A 00` - not always|
 |0x28|0x4|???|
 |0x2C|0x4|Player name, 3 chars and \0, `AAA` in .rpl files|
 |0x30|0xC|Zeroes|
