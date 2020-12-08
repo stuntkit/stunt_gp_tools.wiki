@@ -18,7 +18,7 @@ Polish names were added temporarily, it helps me with digging in my version
 | 10 | Intersector | Krzyżowy ogień | Red | United Kingdom | 7 | Intersections? |  |
 | 11 | Rise N' Fall | Góra czy dół? | Blue | Spain | 6 | Stunts |  |
 | 12 | Wide Wall Chase | Gonitwa na mur | Red | Spain | 5 | Night |  |
-| 13 | Curb City Circuit | Wyboiste maisto | Red | USA | 5 | Curves? |  |
+| 13 | Curb City Circuit | Wyboiste miasto | Red | USA | 5 | Curves? |  |
 | 14 | Waterfront Dash | Wypad nad morze | Red | Italy | 9 | Curves? |  |
 | 15 | Freefall Freeway | Opadająca autostrada | Blue | Spain | 6 | Night |  |
 | 16 | High Roller | Zrolowany | Red | Germany | 7 | Curves? |  |
