@@ -12,7 +12,7 @@ Welcome to the Stunt GP formats wiki!
 * [[Championship]]
 * File formats
     * [[.wad (Worms .dir)|.dir format]]
-    * [[.pc|.PC format]]
+    * [[.pc/.dc|Texture format]]
     * [[.PMD|.PMD format]]
     * [[config.cfg|Binary config file]]
     * [[setup.bin save file|Save file]]
