@@ -10,7 +10,7 @@
 * [[Championship]]
 * File formats
     * [[.wad|.dir format]]
-    * [[.pc|.PC format]]
+    * [[.pc/.dc|Texture format]]
     * [[.PMD|.PMD format]]
     * [[config.cfg|Binary config file]]
     * [[setup.bin|Save file]]
