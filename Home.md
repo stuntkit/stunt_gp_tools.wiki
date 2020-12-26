@@ -5,7 +5,6 @@
 * [[Controls]]
 * [[Game engine limitations|Limitations]]
 * [[Music used in the game|Music]]
-* [[Tracks|Tracks]]
 * [[Stunts]]
 * [[Arcade]]
 * [[Championship]]
@@ -20,4 +19,5 @@
 
 Stuff already ported over:
 
-* [[Cars|Cars]]
+* [[Cars|https://sgp.halamix2.pl/wiki/Cars]]
+* [[Tracks|https://sgp.halamix2.pl/wiki/Tracks]]
