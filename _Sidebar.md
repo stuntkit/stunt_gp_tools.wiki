@@ -8,11 +8,4 @@
 * [[Stunts]]
 * [[Arcade]]
 * [[Championship]]
-* File formats
-    * [[.dir format]]
-    * [[Texture format]]
-    * [[.PMD format]]
-    * [[Binary config file]]
-    * [[Save file]]
-    * [[Ghost file]]
 * [[Misc]]
