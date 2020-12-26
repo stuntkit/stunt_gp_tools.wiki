@@ -6,7 +6,6 @@
 * [[Game engine limitations|Limitations]]
 * [[Music|Music]]
 * [[Tracks|Tracks]]
-* [[Cars|Cars]]
 * [[Stunts]]
 * [[Arcade]]
 * [[Championship]]
