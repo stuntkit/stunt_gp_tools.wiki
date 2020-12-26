@@ -1,4 +1,4 @@
-Welcome to the Stunt GP formats wiki!
+# New wiki at https://sgp.halamix2.pl/
 
 * [[The game won't boot on Windows 10 :(|Game won't run]]
 * [[Configuration]]
@@ -6,7 +6,6 @@ Welcome to the Stunt GP formats wiki!
 * [[Game engine limitations|Limitations]]
 * [[Music used in the game|Music]]
 * [[Tracks|Tracks]]
-* [[Cars|Cars]]
 * [[Stunts]]
 * [[Arcade]]
 * [[Championship]]
@@ -18,3 +17,7 @@ Welcome to the Stunt GP formats wiki!
     * [[setup.bin save file|Save file]]
     * [[ghostXX.bin and .rpl files|Ghost file]]
 * [[Misc|Misc]]
+
+Stuff already ported over:
+
+* [[Cars|Cars]]
