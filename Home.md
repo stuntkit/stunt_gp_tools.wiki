@@ -9,7 +9,6 @@
 * [[Arcade]]
 * [[Championship]]
 * File formats
-    * [[.wad (Worms .dir)|.dir format]]
     * [[.pc/.dc|Texture format]]
     * [[.PMD|.PMD format]]
     * [[config.cfg|Binary config file]]
@@ -21,3 +20,5 @@ Stuff already ported over:
 
 * [[Cars|https://sgp.halamix2.pl/wiki/Cars]]
 * [[Tracks|https://sgp.halamix2.pl/wiki/Tracks]]
+* File formats
+    * [[.wad (Worms .dir)|https://sgp.halamix2.pl/wiki/File_archive]]
