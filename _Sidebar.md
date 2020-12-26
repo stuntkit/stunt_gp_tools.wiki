@@ -1,3 +1,5 @@
+# [[New wiki|https://sgp.halamix2.pl/]]
+
 * [[The game won't run on Windows 10|Game won't run]]
 * [[Configuration]]
 * [[Controls]]
